@@ -1,4 +1,4 @@
-# The privacy policy for "The Nearest Birthday"
+# Privacy policy for "The Nearest Birthday"
 
 The application "The Nearest Birthday" doesn't send any information about contacts from your device.
 
