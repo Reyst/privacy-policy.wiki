@@ -1,0 +1,1 @@
+The Application is under construction. All of the using accounts are developers' accounts. At this state the application doesn't work with general users' accounts.
